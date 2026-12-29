@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Sentence_MakePeaceFailed.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] a refusé de pardonner.</li>
+  </Sentence_MakePeaceFailed.rulePack.rulesStrings>
+  <Sentence_MakePeaceSucceeded.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] a accepté d'oublier l'affront.</li>
+  </Sentence_MakePeaceSucceeded.rulePack.rulesStrings>
+  <Sentence_ApologyFailed.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] n'a pas accepté les excuses.</li>
+  </Sentence_ApologyFailed.rulePack.rulesStrings>
+  <Sentence_ApologySucceeded.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] a accepté les excuses.</li>
+  </Sentence_ApologySucceeded.rulePack.rulesStrings>
+  <Sentence_ApologySucceededBig.rulePack.rulesStrings>
+    <li>sent-&gt;Ces excuses sincères ont rapproché [RECIPIENT_nameDef] et [INITIATOR_nameDef].</li>
+  </Sentence_ApologySucceededBig.rulePack.rulesStrings>
+  <Sentence_CC_Colonist.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures coloniales.</li>
+  </Sentence_CC_Colonist.rulePack.rulesStrings>
+  <Sentence_CC_Glitterworld.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures des mondes avancés.</li>
+  </Sentence_CC_Glitterworld.rulePack.rulesStrings>
+  <Sentence_CC_Urbworld.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures des mondes urbains.</li>
+  </Sentence_CC_Urbworld.rulePack.rulesStrings>
+  <Sentence_CC_Tribal.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures tribales.</li>
+  </Sentence_CC_Tribal.rulePack.rulesStrings>
+  <Sentence_CC_Midworld.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures des mondes intermédiaires.</li>
+  </Sentence_CC_Midworld.rulePack.rulesStrings>
+  <Sentence_CC_Imperial.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures impériales.</li>
+  </Sentence_CC_Imperial.rulePack.rulesStrings>
+</LanguageData>
