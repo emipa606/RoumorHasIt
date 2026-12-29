@@ -50,42 +50,42 @@
     <li>r_logentry->[RECIPIENT_nameDef] heard a rumor from [INITIATOR_nameDef].</li>
   -->
   <ChattedAboutSomeone.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a discuté des autres colons avec [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a discuté des autres colons avec [RECIPIENT_nameDef].</li>
   </ChattedAboutSomeone.logRulesInitiator.rulesStrings>
   <Apologize.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a présenté ses excuses à [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a présenté ses excuses à [RECIPIENT_nameDef].</li>
   </Apologize.logRulesInitiator.rulesStrings>
   <Apologize.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[RECIPIENT_nameDef] a reçu les excuses de [INITIATOR_nameDef].</li>
+    <li>r_logentry->[RECIPIENT_nameDef] a reçu les excuses de [INITIATOR_nameDef].</li>
   </Apologize.logRulesRecipient.rulesStrings>
   <MakePeace.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a essayé de convaincre [RECIPIENT_nameDef] de pardonner un affront.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a essayé de convaincre [RECIPIENT_nameDef] de pardonner un affront.</li>
   </MakePeace.logRulesInitiator.rulesStrings>
   <MakePeace.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] de pardonner un affront.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] de pardonner un affront.</li>
   </MakePeace.logRulesRecipient.rulesStrings>
   <SharedSecret.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a partagé un secret avec [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a partagé un secret avec [RECIPIENT_nameDef].</li>
   </SharedSecret.logRulesInitiator.rulesStrings>
   <SharedSecret.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a partagé un secret avec [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a partagé un secret avec [RECIPIENT_nameDef].</li>
   </SharedSecret.logRulesRecipient.rulesStrings>
   <RevealSecret.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a révélé le secret d'un autre colon à [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a révélé le secret d'un autre colon à [RECIPIENT_nameDef].</li>
   </RevealSecret.logRulesInitiator.rulesStrings>
   <RevealSecret.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[RECIPIENT_nameDef] a appris de [INITIATOR_nameDef] le secret d'un autre colon.</li>
+    <li>r_logentry->[RECIPIENT_nameDef] a appris de [INITIATOR_nameDef] le secret d'un autre colon.</li>
   </RevealSecret.logRulesRecipient.rulesStrings>
   <SpreadRumors.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a rapporté une rumeur à [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a rapporté une rumeur à [RECIPIENT_nameDef].</li>
   </SpreadRumors.logRulesInitiator.rulesStrings>
   <SpreadRumors.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[RECIPIENT_nameDef] a entendu une rumeur de la bouche de [INITIATOR_nameDef].</li>
+    <li>r_logentry->[RECIPIENT_nameDef] a entendu une rumeur de la bouche de [INITIATOR_nameDef].</li>
   </SpreadRumors.logRulesRecipient.rulesStrings>
   <CultureClash.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a vexé [RECIPIENT_nameDef] sans le vouloir,</li>
+    <li>r_logentry->[INITIATOR_nameDef] a vexé [RECIPIENT_nameDef] sans le vouloir,</li>
   </CultureClash.logRulesInitiator.rulesStrings>
   <CultureClash.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[RECIPIENT_nameDef] a subi une insulte de [INITIATOR_nameDef],</li>
+    <li>r_logentry->[RECIPIENT_nameDef] a subi une insulte de [INITIATOR_nameDef],</li>
   </CultureClash.logRulesRecipient.rulesStrings>
 </LanguageData>
